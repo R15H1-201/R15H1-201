@@ -41,7 +41,7 @@ Alongside security work, I actively solve daily coding challenges to keep my pro
 - 🛡️ Learning infrastructure protection and offensive/defensive security fundamentals
 - 💻 Building tools that blend front-end development with security utilities
 - 📅 Solving coding challenges daily to strengthen core programming skills
-- 🎓 Campus Ambassador at **GeeksforGeeks**
+- 🎓 Campus Ambassador at **HackerRank**
 
 ### 🎯 Open To
 
@@ -140,13 +140,26 @@ A simple, practical utility built to explore encoding schemes and deliver a clea
 ## 💼 Experience
 
 ### Campus Ambassador
-**GeeksforGeeks** | *Present*
+**HackerRank** | *Present*
 
-Representing GeeksforGeeks on campus, driving student engagement with coding culture, contests, and community initiatives at Indira University.
+Representing HackerRank on campus at Indira University, encouraging students to build coding skills through practice and challenges.
 
-- Promoting GeeksforGeeks coding contests, articles, and learning resources among peers
-- Organizing and encouraging participation in coding and DSA practice within the campus community
-- Acting as a bridge between GeeksforGeeks and the student developer community
+- Introducing peers to HackerRank's coding practice and learning resources
+- Encouraging participation in coding challenges and contests within the campus community
+- Connecting students at Indira University with HackerRank's practice tools and learning resources
+
+`Community Building` `Coding Advocacy` `Peer Engagement`
+
+---
+
+### Campus Ambassador
+**GeeksforGeeks** | *Jun 2026 – Nov 2026*
+
+Represented GeeksforGeeks on campus at Indira University, driving student engagement with coding culture, contests, and community initiatives.
+
+- Promoted GeeksforGeeks coding contests, articles, and learning resources among peers
+- Organized and encouraged participation in coding and DSA practice within the campus community
+- Acted as a bridge between GeeksforGeeks and the student developer community
 
 `Community Building` `DSA Advocacy` `Event Promotion`
 
